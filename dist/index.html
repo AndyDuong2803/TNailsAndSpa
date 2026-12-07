@@ -1172,25 +1172,31 @@
         </div>
       </div>
       <div class="col-lg-5 col-xs-12">
-        <div class="left-text-content right">
-          <p>
-            &copy; Copyright <span>T Nails and Spa </span><br />
-            All Rights Reserved
-            <br />
-            Designed By
-            <a
-              class="footer-credit-link"
-              href="https://www.kruzoservice.com"
-              target="_blank"
-              rel="noopener"
-              >KruzoService</a
-            >
+        <div class="left-text-content right" style="text-align: center">
+          <p style="text-align: center">
+            Copyright &copy; <span class="footer-year"></span> T Nails and Spa. All rights reserved.<br />
+            <span style="font-size: 12px; opacity: 0.75">
+              This website is built and maintained by
+              <a
+                class="footer-credit-link"
+                href="https://kruzoservice.com"
+                target="_blank"
+                rel="noopener"
+                title="Kruzo Service - website design and maintenance"
+                >Kruzo Service</a
+              >
+            </span>
           </p>
         </div>
       </div>
     </div>
   </div>
 </footer>
+<script>
+  document.querySelectorAll(".footer-year").forEach((year) => {
+    year.textContent = new Date().getFullYear();
+  });
+</script>
     <!--Popup -->
 
     <!--//Popup  -->
